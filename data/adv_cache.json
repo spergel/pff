@@ -175,8 +175,8 @@
     "yahoo_ticker": "AMH-PG"
   },
   "035710821": {
-    "adv_30d": 56777,
-    "fetched_date": "2026-12-04",
+    "adv_30d": 55371,
+    "fetched_date": "2026-12-13",
     "yahoo_ticker": "NLY-PJ"
   },
   "035710870": {
@@ -198,6 +198,11 @@
     "adv_30d": null,
     "fetched_date": "2026-12-12",
     "yahoo_ticker": null
+  },
+  "04018VAA1": {
+    "adv_30d": 2052910,
+    "fetched_date": "2026-12-13",
+    "yahoo_ticker": "ARES"
   },
   "045487204": {
     "adv_30d": 15530,
@@ -952,6 +957,11 @@
   "404280EH8": {
     "adv_30d": 1595352,
     "fetched_date": "2026-06-04",
+    "yahoo_ticker": "HSBC"
+  },
+  "404280EJ4": {
+    "adv_30d": 1738840,
+    "fetched_date": "2026-12-13",
     "yahoo_ticker": "HSBC"
   },
   "404280FA2": {
