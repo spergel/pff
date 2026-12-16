@@ -3164,6 +3164,11 @@
     "fetched_date": "2026-04-20",
     "yahoo_ticker": null
   },
+  "BV8CZK9": {
+    "adv_30d": null,
+    "fetched_date": "2026-12-16",
+    "yahoo_ticker": null
+  },
   "BVBFK11": {
     "adv_30d": 9253352,
     "fetched_date": "2026-10-01",
@@ -3365,8 +3370,8 @@
     "yahoo_ticker": null
   },
   "CASHUSD00": {
-    "adv_30d": 1519484,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 1625207,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "USD"
   },
   "COYO8456254": {
@@ -3615,8 +3620,8 @@
     "yahoo_ticker": "MFA-PB"
   },
   "PFEP0462051": {
-    "adv_30d": 16025,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 20230,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "ACR-PC"
   },
   "PFEP0489187": {
@@ -3655,8 +3660,8 @@
     "yahoo_ticker": "CIM-PB"
   },
   "PFEP0524637": {
-    "adv_30d": 25906,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 25718,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "PMT-PA"
   },
   "PFEP0524728": {
@@ -3695,8 +3700,8 @@
     "yahoo_ticker": "CODI-PA"
   },
   "PFEP0531053": {
-    "adv_30d": 24044,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 26844,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "PMT-PB"
   },
   "PFEP0531699": {
@@ -3835,8 +3840,8 @@
     "yahoo_ticker": "AHL-PE"
   },
   "PFEP0576793": {
-    "adv_30d": 5404,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 10589,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "BFS-PE"
   },
   "PFEP0577072": {
@@ -3905,8 +3910,8 @@
     "yahoo_ticker": null
   },
   "PFEP0591420": {
-    "adv_30d": 8070,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 9778,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "UZD"
   },
   "PFEP0596403": {
@@ -3965,8 +3970,8 @@
     "yahoo_ticker": "BW-PA"
   },
   "PFEP0598391": {
-    "adv_30d": 40606,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 44576,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "PEB-PG"
   },
   "PFEP0598409": {
@@ -4050,8 +4055,8 @@
     "yahoo_ticker": "TRTN-PE"
   },
   "PFEP0599613": {
-    "adv_30d": 39516,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 43545,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "PMT-PC"
   },
   "PFEP0599753": {
@@ -4115,8 +4120,8 @@
     "yahoo_ticker": "KMPB"
   },
   "PFEP0601328": {
-    "adv_30d": 24503,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 11478,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "RIV-PA"
   },
   "PFEP0601906": {
@@ -4235,8 +4240,8 @@
     "yahoo_ticker": "RWTO"
   },
   "PFEP0606301": {
-    "adv_30d": 16977,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 22049,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "TRNI"
   },
   "PFEP0606319": {
@@ -4350,13 +4355,13 @@
     "yahoo_ticker": "TRTN-PF"
   },
   "PFEP0607721": {
-    "adv_30d": 101309,
-    "fetched_date": "2026-11-27",
+    "adv_30d": 131325,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "STRK"
   },
   "PFEP0607887": {
-    "adv_30d": 6850,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 7259,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "OXLCG"
   },
   "PFEP0607937": {
@@ -4365,8 +4370,8 @@
     "yahoo_ticker": "RPT-PC"
   },
   "PFEP0607986": {
-    "adv_30d": 97273,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 97645,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "KKR-PD"
   },
   "PFEP0608075": {
@@ -4405,8 +4410,8 @@
     "yahoo_ticker": "STRD"
   },
   "PFEP0608729": {
-    "adv_30d": 26363,
-    "fetched_date": "2026-11-20",
+    "adv_30d": 29422,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "ADAMH"
   },
   "PFEP0608885": {
@@ -4560,8 +4565,8 @@
     "yahoo_ticker": "NEE-PV"
   },
   "PFEP0610584": {
-    "adv_30d": 102734,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 111024,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "FHN-PH"
   },
   "PFEP0610733": {
@@ -4630,8 +4635,8 @@
     "yahoo_ticker": "DX-PD"
   },
   "PFEP0611954": {
-    "adv_30d": 204396,
-    "fetched_date": "2026-12-08",
+    "adv_30d": 103090,
+    "fetched_date": "2026-12-16",
     "yahoo_ticker": "BFH-PC"
   },
   "PFEP0612002": {
