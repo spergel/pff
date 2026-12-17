@@ -1285,8 +1285,8 @@
     "yahoo_ticker": null
   },
   "65473PAT2": {
-    "adv_30d": 5623455,
-    "fetched_date": "2026-11-18",
+    "adv_30d": 5258006,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "NI"
   },
   "665859856": {
@@ -3560,8 +3560,8 @@
     "yahoo_ticker": null
   },
   "PFEP0101675": {
-    "adv_30d": 29443,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 27117,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "JSM"
   },
   "PFEP0139618": {
@@ -3710,8 +3710,8 @@
     "yahoo_ticker": "TWO-PB"
   },
   "PFEP0532747": {
-    "adv_30d": 8510,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 11007,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "VLYPO"
   },
   "PFEP0533315": {
@@ -3725,8 +3725,8 @@
     "yahoo_ticker": "RLJ-PA"
   },
   "PFEP0534842": {
-    "adv_30d": 11938,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 9593,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "GNL-PA"
   },
   "PFEP0535294": {
@@ -3775,8 +3775,8 @@
     "yahoo_ticker": "CODI-PB"
   },
   "PFEP0552968": {
-    "adv_30d": 12569,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 15022,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "OAK-PA"
   },
   "PFEP0553792": {
@@ -3865,8 +3865,8 @@
     "yahoo_ticker": "SYF-PA"
   },
   "PFEP0581280": {
-    "adv_30d": 13693,
-    "fetched_date": "2026-11-27",
+    "adv_30d": 16557,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "CODI-PC"
   },
   "PFEP0582072": {
@@ -3900,8 +3900,8 @@
     "yahoo_ticker": "MFA-PC"
   },
   "PFEP0588665": {
-    "adv_30d": 65103,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 122075,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "BHFAO"
   },
   "PFEP0589762": {
@@ -4155,8 +4155,8 @@
     "yahoo_ticker": "REGCO"
   },
   "PFEP0603704": {
-    "adv_30d": 12146,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 14352,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "GNL-PD"
   },
   "PFEP0603712": {
@@ -4440,8 +4440,8 @@
     "yahoo_ticker": "NLY-PJ"
   },
   "PFEP0608950": {
-    "adv_30d": 3403,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 2352,
+    "fetched_date": "2026-12-17",
     "yahoo_ticker": "OXSQH"
   },
   "PFEP0609008": {
