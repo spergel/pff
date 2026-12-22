@@ -20,48 +20,48 @@
     "yahoo_ticker": "AGNCP"
   },
   "00206R300": {
-    "adv_30d": 45928410,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 45804590,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "T"
   },
   "00206R508": {
-    "adv_30d": 348942,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 385171,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "T-PA"
   },
   "00206R706": {
-    "adv_30d": 403105,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 437422,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "T-PC"
   },
   "00775V104": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "008252827": {
-    "adv_30d": 318413,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 285614,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AMG"
   },
   "008252835": {
-    "adv_30d": 318413,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 285614,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AMG"
   },
   "008252843": {
-    "adv_30d": 318413,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 285614,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AMG"
   },
   "008252850": {
-    "adv_30d": 318413,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 285614,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AMG"
   },
   "008492209": {
-    "adv_30d": 27263,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 26829,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ADC-PA"
   },
   "00912XBQ6": {
@@ -80,13 +80,13 @@
     "yahoo_ticker": null
   },
   "018581603": {
-    "adv_30d": 46764,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 58621,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BFH-PB"
   },
   "018581801": {
-    "adv_30d": 200500,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 91988,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BFH-PC"
   },
   "018820AF7": {
@@ -95,18 +95,18 @@
     "yahoo_ticker": null
   },
   "020002788": {
-    "adv_30d": 98624,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 115631,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ALL-PJ"
   },
   "020002812": {
-    "adv_30d": 70959,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 77447,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ALL-PI"
   },
   "020002838": {
-    "adv_30d": 242251,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 260176,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ALL-PH"
   },
   "021361AD2": {
@@ -136,7 +136,7 @@
   },
   "025676859": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "025816EV7": {
@@ -145,33 +145,33 @@
     "yahoo_ticker": null
   },
   "025932807": {
-    "adv_30d": 509507,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 459463,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AFG"
   },
   "025932864": {
-    "adv_30d": 509507,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 459462,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AFG"
   },
   "025932872": {
-    "adv_30d": 509507,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 459462,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AFG"
   },
   "025932880": {
-    "adv_30d": 509507,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 459462,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AFG"
   },
   "02665T868": {
-    "adv_30d": 15623,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 17208,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AMH-PH"
   },
   "02665T876": {
-    "adv_30d": 10430,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 12731,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AMH-PG"
   },
   "035710821": {
@@ -185,18 +185,18 @@
     "yahoo_ticker": "NLY-PF"
   },
   "03769M205": {
-    "adv_30d": 3817730,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3658245,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "APO"
   },
   "03939A107": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "03939A404": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "04018VAA1": {
@@ -205,23 +205,23 @@
     "yahoo_ticker": "ARES"
   },
   "045487204": {
-    "adv_30d": 15530,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 14139,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ASB-PE"
   },
   "045487402": {
-    "adv_30d": 20121,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 18691,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ASB-PF"
   },
   "045487600": {
-    "adv_30d": 2117227,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 2065852,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ASB"
   },
   "04621X306": {
-    "adv_30d": 407393,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 386909,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AIZ"
   },
   "04621XAK4": {
@@ -230,38 +230,38 @@
     "yahoo_ticker": "AIZ"
   },
   "04686J200": {
-    "adv_30d": 70261,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 75046,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ATH-PB"
   },
   "04686J408": {
-    "adv_30d": 121573,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 125567,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ATH-PD"
   },
   "04686J507": {
-    "adv_30d": 78142,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 94451,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ATH-PE"
   },
   "04686J838": {
     "adv_30d": null,
-    "fetched_date": "2026-12-10",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "04686J861": {
-    "adv_30d": 90118,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 96339,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ATH-PA"
   },
   "04914Y409": {
-    "adv_30d": 106210,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 87890,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ATLC"
   },
   "05461T305": {
-    "adv_30d": 71606,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 88881,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AXS-PE"
   },
   "05463HAC5": {
@@ -270,8 +270,8 @@
     "yahoo_ticker": "AXS"
   },
   "05554M100": {
-    "adv_30d": 2971103,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3368502,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BIP"
   },
   "05565A5R0": {
@@ -325,53 +325,53 @@
     "yahoo_ticker": null
   },
   "05990K841": {
-    "adv_30d": 100548,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 70200,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BANC-PF"
   },
   "060505179": {
-    "adv_30d": 39350087,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 41153834,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BAC"
   },
   "060505195": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "060505229": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "06053U601": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "06055H202": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "06055H400": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "06055H608": {
-    "adv_30d": 244669,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 256951,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BAC-PP"
   },
   "06055H806": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "06055H871": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "06055HAN3": {
@@ -380,18 +380,18 @@
     "yahoo_ticker": null
   },
   "062540307": {
-    "adv_30d": 393277,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 457517,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BOH"
   },
   "062545207": {
-    "adv_30d": 17186,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 16978,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BOH-PA"
   },
   "064058845": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "064058AZ3": {
@@ -411,7 +411,7 @@
   },
   "06417N202": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "072912AA6": {
@@ -430,88 +430,88 @@
     "yahoo_ticker": null
   },
   "084423706": {
-    "adv_30d": 1712860,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1813735,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "WRB"
   },
   "084423805": {
-    "adv_30d": 1712860,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1813863,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "WRB"
   },
   "084423870": {
-    "adv_30d": 1712860,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1813735,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "WRB"
   },
   "084423888": {
-    "adv_30d": 1712860,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1813789,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "WRB"
   },
   "10922N202": {
-    "adv_30d": 1559680,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1928489,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BHF"
   },
   "10922N301": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "10922N509": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "10922N707": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "10922N889": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "11259P109": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "11259P208": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "11259P307": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "11271L102": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "11272B103": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "11276B109": {
-    "adv_30d": 2971103,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3368502,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BIP"
   },
   "11276B208": {
-    "adv_30d": 2971103,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3368502,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BIP"
   },
   "117043604": {
-    "adv_30d": 797150,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 720657,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BC"
   },
   "12542R506": {
@@ -525,23 +525,23 @@
     "yahoo_ticker": "CHSCM"
   },
   "125896837": {
-    "adv_30d": 45953,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 49516,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CMS-PC"
   },
   "125896845": {
-    "adv_30d": 3532490,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3395775,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CMS"
   },
   "125896852": {
-    "adv_30d": 3532490,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3395846,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CMS"
   },
   "125896860": {
-    "adv_30d": 3532490,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3395846,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CMS"
   },
   "125896CB4": {
@@ -550,43 +550,43 @@
     "yahoo_ticker": null
   },
   "12621E301": {
-    "adv_30d": 803283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 825172,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CNO"
   },
   "14040H733": {
-    "adv_30d": 73858,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 79684,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "COF-PN"
   },
   "14040H758": {
-    "adv_30d": 155954,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 163369,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "COF-PL"
   },
   "14040H774": {
-    "adv_30d": 30335,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 26411,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "COF-PK"
   },
   "14040H782": {
-    "adv_30d": 328055,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 348464,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "COF-PJ"
   },
   "14040H824": {
-    "adv_30d": 311701,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 348387,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "COF-PI"
   },
   "14314C105": {
-    "adv_30d": 3967523,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3990622,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CG"
   },
   "172967242": {
-    "adv_30d": 1557,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1420,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CPII"
   },
   "172967PJ4": {
@@ -600,18 +600,18 @@
     "yahoo_ticker": null
   },
   "174610402": {
-    "adv_30d": 129927,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 127433,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CFG-PE"
   },
   "174610600": {
-    "adv_30d": 103420,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 113494,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CFG-PH"
   },
   "174610808": {
-    "adv_30d": 32172,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 37067,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CFG-PI"
   },
   "19075QAE2": {
@@ -625,8 +625,8 @@
     "yahoo_ticker": null
   },
   "21871X208": {
-    "adv_30d": 4543333,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 4750679,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CRBG"
   },
   "21871XAU3": {
@@ -640,28 +640,28 @@
     "yahoo_ticker": null
   },
   "229899307": {
-    "adv_30d": 5893,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 4007,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CFR-PB"
   },
   "233331792": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "233331818": {
-    "adv_30d": 1303130,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1201842,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DTE"
   },
   "233331826": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "233331859": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "23385HAA7": {
@@ -675,18 +675,18 @@
     "yahoo_ticker": null
   },
   "253868822": {
-    "adv_30d": 59507,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 62476,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DLR-PL"
   },
   "253868830": {
-    "adv_30d": 42374,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 46563,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DLR-PK"
   },
   "253868855": {
-    "adv_30d": 35057,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 34670,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DLR-PJ"
   },
   "25401T306": {
@@ -705,13 +705,13 @@
     "yahoo_ticker": null
   },
   "25525P206": {
-    "adv_30d": 1616553,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1489196,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DHC"
   },
   "25525P305": {
-    "adv_30d": 1616553,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1489196,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DHC"
   },
   "25746UDT3": {
@@ -730,18 +730,18 @@
     "yahoo_ticker": null
   },
   "263534307": {
-    "adv_30d": 24961610,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 23916057,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CTVA"
   },
   "26441C402": {
-    "adv_30d": 4950647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 4721047,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DUK"
   },
   "26441C501": {
-    "adv_30d": 231847,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 272206,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DUK-PA"
   },
   "26441CCG8": {
@@ -750,8 +750,8 @@
     "yahoo_ticker": "DUK"
   },
   "26884U505": {
-    "adv_30d": 13149,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 14842,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "EPR-PG"
   },
   "29103HAA5": {
@@ -770,8 +770,8 @@
     "yahoo_ticker": "ESGRF"
   },
   "29364D100": {
-    "adv_30d": 3882647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3715313,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ETR"
   },
   "29364GAS2": {
@@ -785,28 +785,28 @@
     "yahoo_ticker": "ETR"
   },
   "29364N108": {
-    "adv_30d": 3882647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3715286,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ETR"
   },
   "29364P103": {
-    "adv_30d": 3882647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3715313,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ETR"
   },
   "29364W108": {
-    "adv_30d": 3882647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3715286,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ETR"
   },
   "29452E200": {
-    "adv_30d": 157518,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 168208,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "EQH-PA"
   },
   "29452E408": {
-    "adv_30d": 52984,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 58334,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "EQH-PC"
   },
   "29882DAB9": {
@@ -830,43 +830,43 @@
     "yahoo_ticker": null
   },
   "30190A203": {
-    "adv_30d": 702153,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 784186,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FG"
   },
   "30190A609": {
-    "adv_30d": 702153,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 784186,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FG"
   },
   "313745200": {
-    "adv_30d": 16515,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 19143,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FRT-PC"
   },
   "316773837": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "316773860": {
-    "adv_30d": 56109,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 62153,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FITB-PK"
   },
   "316773886": {
-    "adv_30d": 30521,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 42336,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FITB-PA"
   },
   "31959X202": {
-    "adv_30d": 73647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 76070,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FCNCA"
   },
   "31959X400": {
-    "adv_30d": 73647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 76070,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FCNCA"
   },
   "31959XAG8": {
@@ -875,38 +875,38 @@
     "yahoo_ticker": null
   },
   "319626305": {
-    "adv_30d": 73647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 76070,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FCNCA"
   },
   "320517402": {
-    "adv_30d": 22273,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 25828,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FHN-PE"
   },
   "320517840": {
-    "adv_30d": 106575,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 121127,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FHN-PH"
   },
   "320517865": {
-    "adv_30d": 28951,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 32380,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FHN-PF"
   },
   "345370811": {
-    "adv_30d": 51064310,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 52228729,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "F"
   },
   "345370837": {
-    "adv_30d": 51064310,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 52228729,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "F"
   },
   "345370845": {
-    "adv_30d": 51888580,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 52228851,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "F"
   },
   "34954WAA2": {
@@ -916,27 +916,27 @@
   },
   "360271308": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "373334440": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7299208,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "379378300": {
-    "adv_30d": 10124,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 9945,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "GNL-PA"
   },
   "379378409": {
-    "adv_30d": 8825,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 8605,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "GNL-PB"
   },
   "37959E300": {
-    "adv_30d": 562080,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 652550,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "GL"
   },
   "38141GC28": {
@@ -965,8 +965,8 @@
     "yahoo_ticker": "HSBC"
   },
   "404280FA2": {
-    "adv_30d": 1595352,
-    "fetched_date": "2026-06-04",
+    "adv_30d": 1798921,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "HSBC"
   },
   "404280FH7": {
@@ -985,8 +985,8 @@
     "yahoo_ticker": null
   },
   "410120406": {
-    "adv_30d": 1504653,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1639253,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "HWC"
   },
   "416515BC7": {
@@ -995,28 +995,28 @@
     "yahoo_ticker": "HIG"
   },
   "416518603": {
-    "adv_30d": 60713,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 68154,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "HIG-PG"
   },
   "446150757": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "446150773": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "446150781": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "446150823": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "456837BT9": {
@@ -1030,38 +1030,38 @@
     "yahoo_ticker": "PGX"
   },
   "46817M206": {
-    "adv_30d": 598307,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 603291,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "JXN"
   },
   "48128B523": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "48128B549": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "48128B580": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "48128B622": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "48128B648": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "48128B655": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "48128BAQ4": {
@@ -1076,42 +1076,42 @@
   },
   "48251W609": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "48253M104": {
-    "adv_30d": 4942637,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5078924,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KKR"
   },
   "488401308": {
-    "adv_30d": 837520,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 759940,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KMPR"
   },
   "493267843": {
-    "adv_30d": 15176353,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 15889271,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KEY"
   },
   "493267868": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "493267876": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "49446R711": {
-    "adv_30d": 32861,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 39059,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KIM-PM"
   },
   "49446R737": {
-    "adv_30d": 24192,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 27979,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KIM-PL"
   },
   "53079EBM5": {
@@ -1120,8 +1120,8 @@
     "yahoo_ticker": null
   },
   "534187885": {
-    "adv_30d": 47679,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 54646,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "LNC-PD"
   },
   "539439BF5": {
@@ -1135,43 +1135,43 @@
     "yahoo_ticker": null
   },
   "55261F823": {
-    "adv_30d": 265095,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 284878,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MTB-PL"
   },
   "55261F849": {
-    "adv_30d": 86094,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 104258,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MTB-PK"
   },
   "55261F864": {
-    "adv_30d": 93351,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 102300,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MTB-PJ"
   },
   "58844R702": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "58844R850": {
-    "adv_30d": 145430,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 159586,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MBIN"
   },
   "58844R884": {
-    "adv_30d": 145430,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 159586,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MBIN"
   },
   "59156R850": {
-    "adv_30d": 196239,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 208649,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MET-PF"
   },
   "59156R876": {
-    "adv_30d": 194353,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 217507,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MET-PE"
   },
   "59156RCQ9": {
@@ -1190,53 +1190,53 @@
     "yahoo_ticker": null
   },
   "61761J406": {
-    "adv_30d": 277394,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 301294,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PI"
   },
   "61762V200": {
-    "adv_30d": 188425,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 193476,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PE"
   },
   "61762V606": {
-    "adv_30d": 312562,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 346864,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PK"
   },
   "61762V804": {
-    "adv_30d": 106479,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 121363,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PL"
   },
   "61762V838": {
-    "adv_30d": 158720,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 172383,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PQ"
   },
   "61762V853": {
-    "adv_30d": 269341,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 269762,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PP"
   },
   "61762V861": {
-    "adv_30d": 322652,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 348618,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PO"
   },
   "61763E207": {
-    "adv_30d": 170123,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 179032,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MS-PF"
   },
   "637432105": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "63938C405": {
-    "adv_30d": 2530380,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 2900212,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NAVI"
   },
   "641423CK2": {
@@ -1245,28 +1245,28 @@
     "yahoo_ticker": null
   },
   "647551308": {
-    "adv_30d": 730083,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 802649,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NMFC"
   },
   "649445202": {
-    "adv_30d": 71675,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 44075,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FLG-PA"
   },
   "65339K829": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "65339K837": {
-    "adv_30d": 202082,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 229834,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NEE-PU"
   },
   "65339K860": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "65339KDB3": {
@@ -1291,27 +1291,27 @@
   },
   "665859856": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "674001300": {
-    "adv_30d": 13399,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 17628,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "OAK-PA"
   },
   "674001409": {
-    "adv_30d": 18827,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 22982,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "OAK-PB"
   },
   "68003D204": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "68003D303": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "693475BD6": {
@@ -1330,38 +1330,38 @@
     "yahoo_ticker": null
   },
   "694308206": {
-    "adv_30d": 10333,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 12243,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PCG-PA"
   },
   "72348N505": {
-    "adv_30d": 35093,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 45410,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PNFP-PC"
   },
   "724479506": {
-    "adv_30d": 1638460,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1696275,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PBI"
   },
   "73317H206": {
-    "adv_30d": 528323,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 538508,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BPOP"
   },
   "744320805": {
-    "adv_30d": 1848673,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1815430,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PRU"
   },
   "744320870": {
-    "adv_30d": 1848673,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1815434,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PRU"
   },
   "744320888": {
-    "adv_30d": 1848673,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1815454,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PRU"
   },
   "744320BQ4": {
@@ -1375,88 +1375,88 @@
     "yahoo_ticker": "PSA-PU"
   },
   "74460W370": {
-    "adv_30d": 22768,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 24218,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PT"
   },
   "74460W396": {
-    "adv_30d": 53243,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 56283,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PS"
   },
   "74460W420": {
-    "adv_30d": 106109,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 108858,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PR"
   },
   "74460W446": {
-    "adv_30d": 45030,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 47454,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PQ"
   },
   "74460W461": {
-    "adv_30d": 152810,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 159187,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PP"
   },
   "74460W487": {
-    "adv_30d": 78769,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 71267,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PO"
   },
   "74460W511": {
-    "adv_30d": 47582,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 48029,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PN"
   },
   "74460W537": {
-    "adv_30d": 37890,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 35840,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PM"
   },
   "74460W552": {
-    "adv_30d": 115538,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 117108,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PL"
   },
   "74460W578": {
-    "adv_30d": 56054,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 56135,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PK"
   },
   "74460W594": {
-    "adv_30d": 28944,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 34015,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PJ"
   },
   "74460W628": {
-    "adv_30d": 53990,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 53361,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PI"
   },
   "74460W644": {
-    "adv_30d": 59189,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 58791,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PH"
   },
   "74460W669": {
-    "adv_30d": 56434,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 58146,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PG"
   },
   "74460W685": {
-    "adv_30d": 74698,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 75564,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PF"
   },
   "74913G857": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "74913G865": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "74913G873": {
@@ -1470,18 +1470,18 @@
     "yahoo_ticker": null
   },
   "7591EP704": {
-    "adv_30d": 71330,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 83282,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RF-PC"
   },
   "7591EP860": {
-    "adv_30d": 11262753,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 11878422,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RF"
   },
   "7591EP886": {
-    "adv_30d": 149059,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 154617,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RF-PE"
   },
   "759351802": {
@@ -1490,13 +1490,13 @@
     "yahoo_ticker": "RZB"
   },
   "759351885": {
-    "adv_30d": 513013,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 504337,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RGA"
   },
   "75968N309": {
-    "adv_30d": 38554,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 41348,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RNR-PF"
   },
   "775109DH1": {
@@ -1521,22 +1521,22 @@
   },
   "783892201": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "78407R204": {
-    "adv_30d": 3162863,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3226902,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "EIX"
   },
   "78410V200": {
-    "adv_30d": 3162863,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3226809,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "EIX"
   },
   "78440X507": {
-    "adv_30d": 16906,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 17619,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SLG-PI"
   },
   "80282K700": {
@@ -1546,17 +1546,17 @@
   },
   "80620A208": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "808513600": {
-    "adv_30d": 188637,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 211546,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SCHW-PD"
   },
   "808513865": {
-    "adv_30d": 181006,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 200377,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SCHW-PJ"
   },
   "808513CM5": {
@@ -1566,12 +1566,12 @@
   },
   "816300503": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "816851604": {
-    "adv_30d": 5234297,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 4925394,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SRE"
   },
   "816851BS7": {
@@ -1595,23 +1595,23 @@
     "yahoo_ticker": null
   },
   "842587404": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7299066,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "842587800": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7299124,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "842587867": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7299124,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "842587883": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "842587EB9": {
@@ -1620,43 +1620,43 @@
     "yahoo_ticker": "SO"
   },
   "84857L705": {
-    "adv_30d": 769337,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 829717,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SR"
   },
   "857477855": {
-    "adv_30d": 112065,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 124709,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "STT-PG"
   },
   "860630607": {
-    "adv_30d": 1335573,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1346936,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SF"
   },
   "860630706": {
-    "adv_30d": 28968,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 34680,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SF-PB"
   },
   "860630862": {
-    "adv_30d": 51646,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 58674,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SF-PD"
   },
   "860630870": {
-    "adv_30d": 47531,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 56801,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SF-PC"
   },
   "87165B202": {
-    "adv_30d": 142537,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 139022,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SYF-PA"
   },
   "87165B400": {
-    "adv_30d": 52594,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 69285,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SYF-PB"
   },
   "87183XAH6": {
@@ -1675,33 +1675,33 @@
     "yahoo_ticker": null
   },
   "87264A105": {
-    "adv_30d": 5423283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5084666,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TMUS"
   },
   "87264A204": {
-    "adv_30d": 5423283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5084666,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TMUS"
   },
   "87264A303": {
-    "adv_30d": 5423283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5084666,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TMUS"
   },
   "872652102": {
-    "adv_30d": 2656350,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 2355604,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TPG"
   },
   "879433761": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "879433787": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "87971MCL5": {
@@ -1715,8 +1715,8 @@
     "yahoo_ticker": null
   },
   "88224Q305": {
-    "adv_30d": 46362,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 50377,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TCBI-PB"
   },
   "89116C4H7": {
@@ -1731,7 +1731,7 @@
   },
   "893526681": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "893975AA0": {
@@ -1745,38 +1745,38 @@
     "yahoo_ticker": null
   },
   "89832Q695": {
-    "adv_30d": 263600,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 278898,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TFC-PR"
   },
   "89832Q745": {
-    "adv_30d": 146314,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 179204,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TFC-PO"
   },
   "902788405": {
-    "adv_30d": 961800,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1031735,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "UMBF"
   },
   "902973668": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "902973718": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "902973734": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "902973759": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "902973BF2": {
@@ -1785,23 +1785,23 @@
     "yahoo_ticker": null
   },
   "911684702": {
-    "adv_30d": 418320,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 400376,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AD"
   },
   "911684884": {
-    "adv_30d": 418320,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 400378,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "AD"
   },
   "91529Y601": {
-    "adv_30d": 2265417,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1875461,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "UNM"
   },
   "919794404": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "92343VHN7": {
@@ -1815,38 +1815,38 @@
     "yahoo_ticker": "VZ"
   },
   "92343VJL9": {
-    "adv_30d": 24870856,
-    "fetched_date": "2026-11-20",
+    "adv_30d": 21150948,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VZ"
   },
   "92343VJM7": {
-    "adv_30d": 20935001,
-    "fetched_date": "2026-09-03",
+    "adv_30d": 21150948,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VZ"
   },
   "929042794": {
-    "adv_30d": 46356,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 42438,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PO"
   },
   "929042810": {
-    "adv_30d": 28398,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 28074,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PN"
   },
   "929042828": {
-    "adv_30d": 29955,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 30255,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PM"
   },
   "929042844": {
-    "adv_30d": 28021,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 29850,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PL"
   },
   "929089209": {
-    "adv_30d": 59213,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 61690,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VOYA-PB"
   },
   "92939UAV8": {
@@ -1876,27 +1876,27 @@
   },
   "94988U128": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "94988U151": {
-    "adv_30d": 604658,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 615054,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "WFC-PZ"
   },
   "94988U656": {
-    "adv_30d": 168928,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 192523,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "WFC-PY"
   },
   "95002Y202": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "95002Y400": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "95002YAA1": {
@@ -1916,17 +1916,17 @@
   },
   "950810887": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "97650W702": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "98389B878": {
-    "adv_30d": 9501953,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 9048562,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "XEL"
   },
   "B06H0T3": {
@@ -2561,7 +2561,7 @@
   },
   "BMG1624R1079": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "BMG162522756": {
@@ -2595,8 +2595,8 @@
     "yahoo_ticker": "TRTN-PB"
   },
   "BMG9078F1499": {
-    "adv_30d": 25016,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 29131,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TRTN-PC"
   },
   "BMG9078F1564": {
@@ -2616,7 +2616,7 @@
   },
   "BMG9078F3057": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "BMG9SY4": {
@@ -3386,47 +3386,47 @@
   },
   "EP0573691": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "EP0580365": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "EP0585000": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "EP0586206": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "EP0599373": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "EP0599514": {
-    "adv_30d": 18439,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 21224,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TRTN-PE"
   },
   "EP0607309": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "EP0607697": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "EP0610154": {
-    "adv_30d": 28847,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 36309,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TRTN-PG"
   },
   "EQ0000000002458219": {
@@ -3464,39 +3464,44 @@
     "fetched_date": "2026-12-02",
     "yahoo_ticker": "AQN"
   },
+  "EQ0038635600001000": {
+    "adv_30d": 1489234,
+    "fetched_date": "2026-12-22",
+    "yahoo_ticker": "DHC"
+  },
   "G05384162": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "G05384204": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "G16249149": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "G16249156": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "G16249164": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "G16252267": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "G16252275": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "G16258231": {
@@ -3505,8 +3510,8 @@
     "yahoo_ticker": "BEP-PA"
   },
   "G7498P127": {
-    "adv_30d": 57604,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 62096,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RNR-PG"
   },
   "Holdings": {
@@ -3580,13 +3585,13 @@
     "yahoo_ticker": "EPR-PE"
   },
   "PFEP0423004": {
-    "adv_30d": 52417,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 26529,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DHCNI"
   },
   "PFEP0423905": {
-    "adv_30d": 4474,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5057,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MITT-PA"
   },
   "PFEP0425074": {
@@ -3720,8 +3725,8 @@
     "yahoo_ticker": "IVR-PC"
   },
   "PFEP0534511": {
-    "adv_30d": 30361,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 31081,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RLJ-PA"
   },
   "PFEP0534842": {
@@ -3780,8 +3785,8 @@
     "yahoo_ticker": "OAK-PA"
   },
   "PFEP0553792": {
-    "adv_30d": 48005,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 40316,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "UNMA"
   },
   "PFEP0558197": {
@@ -3810,8 +3815,8 @@
     "yahoo_ticker": "PEB-PF"
   },
   "PFEP0565390": {
-    "adv_30d": 8037,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 7797,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PEB-PE"
   },
   "PFEP0566463": {
@@ -3820,8 +3825,8 @@
     "yahoo_ticker": "CIM-PD"
   },
   "PFEP0569459": {
-    "adv_30d": 70016,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 108045,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BHFAP"
   },
   "PFEP0573006": {
@@ -3845,8 +3850,8 @@
     "yahoo_ticker": "BFS-PE"
   },
   "PFEP0577072": {
-    "adv_30d": 11078,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 12710,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MITT-PC"
   },
   "PFEP0579284": {
@@ -3870,8 +3875,8 @@
     "yahoo_ticker": "CODI-PC"
   },
   "PFEP0582072": {
-    "adv_30d": 7284,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 8605,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "GNL-PB"
   },
   "PFEP0583278": {
@@ -3920,8 +3925,8 @@
     "yahoo_ticker": "LANDO"
   },
   "PFEP0596403": {
-    "adv_30d": 92966,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 192794,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BHFAN"
   },
   "PFEP0596916": {
@@ -3930,8 +3935,8 @@
     "yahoo_ticker": "VNO-PN"
   },
   "PFEP0596940": {
-    "adv_30d": 12887,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 9949,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "UZE"
   },
   "PFEP0597104": {
@@ -3965,13 +3970,13 @@
     "yahoo_ticker": "RC-PC"
   },
   "PFEP0597963": {
-    "adv_30d": 46217,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 50390,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KKRS"
   },
   "PFEP0598359": {
-    "adv_30d": 25639,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 22631,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BW-PA"
   },
   "PFEP0598391": {
@@ -3980,8 +3985,8 @@
     "yahoo_ticker": "PEB-PG"
   },
   "PFEP0598409": {
-    "adv_30d": 12390,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 14474,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "UZF"
   },
   "PFEP0598425": {
@@ -3990,8 +3995,8 @@
     "yahoo_ticker": "SHO-PH"
   },
   "PFEP0598458": {
-    "adv_30d": 10262,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 11031,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ACR-PD"
   },
   "PFEP0598623": {
@@ -4015,8 +4020,8 @@
     "yahoo_ticker": "ATLCP"
   },
   "PFEP0598953": {
-    "adv_30d": 7506,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 15996,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CTO-PA"
   },
   "PFEP0599118": {
@@ -4045,8 +4050,8 @@
     "yahoo_ticker": "INN-PF"
   },
   "PFEP0599472": {
-    "adv_30d": 83555,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 86029,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TDS-PV"
   },
   "PFEP0599480": {
@@ -4095,8 +4100,8 @@
     "yahoo_ticker": "FBRT-PE"
   },
   "PFEP0600247": {
-    "adv_30d": 19478,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 22202,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "HPP-PC"
   },
   "PFEP0600270": {
@@ -4105,8 +4110,8 @@
     "yahoo_ticker": "EFSCP"
   },
   "PFEP0600288": {
-    "adv_30d": 65468,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 89462,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BHFAM"
   },
   "PFEP0600593": {
@@ -4175,9 +4180,9 @@
     "yahoo_ticker": "ABXL"
   },
   "PFEP0604009": {
-    "adv_30d": 61712,
-    "fetched_date": "2026-12-11",
-    "yahoo_ticker": "ET-PI"
+    "adv_30d": null,
+    "fetched_date": "2026-12-22",
+    "yahoo_ticker": null
   },
   "PFEP0604066": {
     "adv_30d": 389814,
@@ -4220,8 +4225,8 @@
     "yahoo_ticker": "TRNZ"
   },
   "PFEP0605626": {
-    "adv_30d": 121858,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 114053,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SCE-PN"
   },
   "PFEP0605642": {
@@ -4305,8 +4310,8 @@
     "yahoo_ticker": "MBINL"
   },
   "PFEP0607291": {
-    "adv_30d": 95805,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 118669,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CRBD"
   },
   "PFEP0607309": {
@@ -4325,8 +4330,8 @@
     "yahoo_ticker": "PCG-PX"
   },
   "PFEP0607408": {
-    "adv_30d": 15784,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 19969,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RCD"
   },
   "PFEP0607499": {
@@ -4410,8 +4415,8 @@
     "yahoo_ticker": "MBNKO"
   },
   "PFEP0608562": {
-    "adv_30d": 138298,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 178425,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "STRD"
   },
   "PFEP0608729": {
@@ -4420,8 +4425,8 @@
     "yahoo_ticker": "ADAMH"
   },
   "PFEP0608885": {
-    "adv_30d": 2127150,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 2523073,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "STRC"
   },
   "PFEP0608893": {
@@ -4450,8 +4455,8 @@
     "yahoo_ticker": "OXSQH"
   },
   "PFEP0609008": {
-    "adv_30d": 3257,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 4809,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NEWTP"
   },
   "PFEP0609032": {
@@ -4465,13 +4470,13 @@
     "yahoo_ticker": "AGNCZ"
   },
   "PFEP0609180": {
-    "adv_30d": 114695,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 147749,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DTK"
   },
   "PFEP0609214": {
-    "adv_30d": 20913,
-    "fetched_date": "2026-12-02",
+    "adv_30d": 17728,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CIMP"
   },
   "PFEP0609222": {
@@ -4485,18 +4490,18 @@
     "yahoo_ticker": "RITM-PE"
   },
   "PFEP0609321": {
-    "adv_30d": 217214,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 233886,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "XELLL"
   },
   "PFEP0609420": {
-    "adv_30d": 96743,
-    "fetched_date": "2026-12-11",
+    "adv_30d": 103491,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TCPA"
   },
   "PFEP0609560": {
-    "adv_30d": 86094,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 104261,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MTB-PK"
   },
   "PFEP0609636": {
@@ -4540,8 +4545,8 @@
     "yahoo_ticker": "RITM-PF"
   },
   "PFEP0610246": {
-    "adv_30d": 178330,
-    "fetched_date": "2026-12-10",
+    "adv_30d": 229025,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "C-PR"
   },
   "PFEP0610261": {
@@ -4581,7 +4586,7 @@
   },
   "PFEP0610733": {
     "adv_30d": null,
-    "fetched_date": "2026-12-11",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "PFEP0610790": {
@@ -4666,7 +4671,7 @@
   },
   "US00123Q5009": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US00123Q6098": {
@@ -4676,12 +4681,12 @@
   },
   "US00123Q8078": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US00123Q8318": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US00123Q8565": {
@@ -4691,22 +4696,22 @@
   },
   "US00123Q8722": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US00206R3003": {
-    "adv_30d": 45928410,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 45802236,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "T"
   },
   "US00206R5081": {
-    "adv_30d": 348942,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 385148,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "T-PA"
   },
   "US00206R7061": {
-    "adv_30d": 403105,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 437375,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "T-PC"
   },
   "US00489Q2012": {
@@ -4750,13 +4755,13 @@
     "yahoo_ticker": "ADC-PA"
   },
   "US0126532003": {
-    "adv_30d": 2345900,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 2190169,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ALB"
   },
   "US0158578080": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US0200023093": {
@@ -4830,8 +4835,8 @@
     "yahoo_ticker": "AMH-PG"
   },
   "US0357108218": {
-    "adv_30d": 55371,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 53515,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NLY-PJ"
   },
   "US0357108473": {
@@ -4845,8 +4850,8 @@
     "yahoo_ticker": "NLY-PG"
   },
   "US0357108705": {
-    "adv_30d": 84215,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 74327,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NLY-PF"
   },
   "US03769M2052": {
@@ -4865,13 +4870,13 @@
     "yahoo_ticker": "ABR-PF"
   },
   "US0389238686": {
-    "adv_30d": 60889,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 51654,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ABR-PE"
   },
   "US0389238769": {
-    "adv_30d": 76522,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 64114,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ABR-PD"
   },
   "US03939A1079": {
@@ -4980,8 +4985,8 @@
     "yahoo_ticker": "AXS-PE"
   },
   "US05554M1009": {
-    "adv_30d": 2971103,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3368445,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BIP"
   },
   "US05580M7939": {
@@ -5150,8 +5155,8 @@
     "yahoo_ticker": null
   },
   "US0970232049": {
-    "adv_30d": 7120110,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7514084,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BA"
   },
   "US10482B2007": {
@@ -5185,18 +5190,18 @@
     "yahoo_ticker": null
   },
   "US10950A2050": {
-    "adv_30d": 3380443,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3159922,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BTSG"
   },
   "US11259P1093": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US11259P2083": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US11259P3073": {
@@ -5215,8 +5220,8 @@
     "yahoo_ticker": null
   },
   "US11276B1098": {
-    "adv_30d": 2971103,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3368445,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BIP"
   },
   "US11276B2088": {
@@ -5225,8 +5230,8 @@
     "yahoo_ticker": "BIP"
   },
   "US1167942077": {
-    "adv_30d": 2249013,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1843356,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "BRKR"
   },
   "US1170434062": {
@@ -5241,27 +5246,27 @@
   },
   "US12542R2094": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US12542R3084": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US12542R5063": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US12542R7044": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US12542R8034": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US1258968379": {
@@ -5270,13 +5275,13 @@
     "yahoo_ticker": "CMS-PC"
   },
   "US1258968452": {
-    "adv_30d": 3532490,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3395751,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CMS"
   },
   "US1258968528": {
-    "adv_30d": 3532490,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3395765,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CMS"
   },
   "US1258968601": {
@@ -5350,13 +5355,13 @@
     "yahoo_ticker": "CIM-PA"
   },
   "US16934Q4064": {
-    "adv_30d": 93816,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 93118,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CIM-PB"
   },
   "US16934Q5053": {
-    "adv_30d": 66432,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 60180,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CIM-PC"
   },
   "US16934Q6044": {
@@ -5375,8 +5380,8 @@
     "yahoo_ticker": null
   },
   "US17259U4022": {
-    "adv_30d": 435873,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 508869,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "CION"
   },
   "US1729672428": {
@@ -5456,12 +5461,12 @@
   },
   "US2333317921": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US2333318184": {
-    "adv_30d": 1303130,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1201837,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DTE"
   },
   "US2333318267": {
@@ -5471,7 +5476,7 @@
   },
   "US2333318598": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US2527844003": {
@@ -5480,8 +5485,8 @@
     "yahoo_ticker": "DRH"
   },
   "US2538688225": {
-    "adv_30d": 59507,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 62476,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DLR-PL"
   },
   "US2538688308": {
@@ -5520,13 +5525,13 @@
     "yahoo_ticker": "DCOM"
   },
   "US25525P2065": {
-    "adv_30d": 1616553,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1489195,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DHC"
   },
   "US25525P3055": {
-    "adv_30d": 1616553,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1489195,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DHC"
   },
   "US2635343070": {
@@ -5535,13 +5540,13 @@
     "yahoo_ticker": "CTVA"
   },
   "US26441C4024": {
-    "adv_30d": 4950647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 4720906,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DUK"
   },
   "US26441C5013": {
-    "adv_30d": 231847,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 272177,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "DUK-PA"
   },
   "US26441C8819": {
@@ -5600,13 +5605,13 @@
     "yahoo_ticker": null
   },
   "US29364D1000": {
-    "adv_30d": 3882647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3715174,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ETR"
   },
   "US29364N1081": {
-    "adv_30d": 3882647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3715174,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ETR"
   },
   "US29364P1030": {
@@ -5615,8 +5620,8 @@
     "yahoo_ticker": "ETR"
   },
   "US29364W1080": {
-    "adv_30d": 3882647,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 3715174,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ETR"
   },
   "US29380T4022": {
@@ -5735,18 +5740,18 @@
     "yahoo_ticker": "FHN-PF"
   },
   "US3453708113": {
-    "adv_30d": 51064310,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 52228037,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "F"
   },
   "US3453708378": {
-    "adv_30d": 51064310,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 52228037,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "F"
   },
   "US3453708451": {
-    "adv_30d": 51064310,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 52228037,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "F"
   },
   "US34988V1061": {
@@ -5770,8 +5775,8 @@
     "yahoo_ticker": "FOSL"
   },
   "US35243J2006": {
-    "adv_30d": 45134,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 45937,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "FBRT-PE"
   },
   "US3602713089": {
@@ -5780,8 +5785,8 @@
     "yahoo_ticker": null
   },
   "US3733344408": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7298992,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "US3765468000": {
@@ -5861,12 +5866,12 @@
   },
   "US42824C2089": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US4440973075": {
-    "adv_30d": 19111,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 22202,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "HPP-PC"
   },
   "US4461507570": {
@@ -5930,8 +5935,8 @@
     "yahoo_ticker": null
   },
   "US48251K2096": {
-    "adv_30d": 43524,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 44550,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KREF-PA"
   },
   "US48251W5004": {
@@ -5975,8 +5980,8 @@
     "yahoo_ticker": null
   },
   "US49446R7118": {
-    "adv_30d": 32861,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 39026,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "KIM-PM"
   },
   "US49446R7373": {
@@ -6025,8 +6030,8 @@
     "yahoo_ticker": "MFA-PB"
   },
   "US55272X5086": {
-    "adv_30d": 52830,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 62976,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MFA-PC"
   },
   "US55272X7066": {
@@ -6080,28 +6085,28 @@
     "yahoo_ticker": "MET-PE"
   },
   "US5949728530": {
-    "adv_30d": 2551527,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 2522578,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "STRC"
   },
   "US5949728613": {
-    "adv_30d": 139450,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 178424,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "STRD"
   },
   "US5949728795": {
-    "adv_30d": 208760,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 248251,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "STRF"
   },
   "US5949728878": {
-    "adv_30d": 131473,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 145329,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "STRK"
   },
   "US5950173022": {
-    "adv_30d": 17378557,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 16205975,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "MCHP"
   },
   "US5977423038": {
@@ -6155,8 +6160,8 @@
     "yahoo_ticker": "MS-PF"
   },
   "US62913M2061": {
-    "adv_30d": 48624,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 19741,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NGL-PB"
   },
   "US6374321056": {
@@ -6190,18 +6195,18 @@
     "yahoo_ticker": "RITM-PA"
   },
   "US64828T4094": {
-    "adv_30d": 47283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 50284,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RITM-PB"
   },
   "US64828T5083": {
-    "adv_30d": 58126,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 64795,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RITM-PC"
   },
   "US64828T7063": {
-    "adv_30d": 98268,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 108976,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RITM-PD"
   },
   "US64828T8053": {
@@ -6210,8 +6215,8 @@
     "yahoo_ticker": "RITM-PE"
   },
   "US64828T8889": {
-    "adv_30d": 77971,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 90775,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RITM-PF"
   },
   "US6494452021": {
@@ -6255,8 +6260,8 @@
     "yahoo_ticker": "NEE-PT"
   },
   "US65339F6557": {
-    "adv_30d": 319661,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 289359,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "NEE-PV"
   },
   "US65339F6631": {
@@ -6281,7 +6286,7 @@
   },
   "US65339K8606": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US6658598569": {
@@ -6315,18 +6320,18 @@
     "yahoo_ticker": null
   },
   "US68389X2045": {
-    "adv_30d": 1204816,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 1295450,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "ORCL-PD"
   },
   "US69331C3060": {
-    "adv_30d": 10333,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 12243,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PCG-PA"
   },
   "US69351T8669": {
-    "adv_30d": 8633733,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 8817048,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PPL"
   },
   "US6943082064": {
@@ -6365,8 +6370,8 @@
     "yahoo_ticker": "PMT-PB"
   },
   "US70931T5092": {
-    "adv_30d": 43135,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 45437,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PMT-PC"
   },
   "US70931T7072": {
@@ -6430,13 +6435,13 @@
     "yahoo_ticker": "PRU"
   },
   "US74460W3960": {
-    "adv_30d": 53243,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 56283,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PS"
   },
   "US74460W4208": {
-    "adv_30d": 106109,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 108858,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PR"
   },
   "US74460W4463": {
@@ -6445,8 +6450,8 @@
     "yahoo_ticker": "PSA-PQ"
   },
   "US74460W4612": {
-    "adv_30d": 152810,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 159150,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PP"
   },
   "US74460W4877": {
@@ -6455,8 +6460,8 @@
     "yahoo_ticker": "PSA-PO"
   },
   "US74460W5114": {
-    "adv_30d": 47582,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 48029,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PN"
   },
   "US74460W5379": {
@@ -6465,8 +6470,8 @@
     "yahoo_ticker": "PSA-PM"
   },
   "US74460W5528": {
-    "adv_30d": 115538,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 117083,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PL"
   },
   "US74460W5783": {
@@ -6475,8 +6480,8 @@
     "yahoo_ticker": "PSA-PK"
   },
   "US74460W5940": {
-    "adv_30d": 28944,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 34015,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PJ"
   },
   "US74460W6286": {
@@ -6485,18 +6490,18 @@
     "yahoo_ticker": "PSA-PI"
   },
   "US74460W6443": {
-    "adv_30d": 59189,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 58791,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PH"
   },
   "US74460W6690": {
-    "adv_30d": 56434,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 58146,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PG"
   },
   "US74460W6856": {
-    "adv_30d": 74698,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 75564,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "PSA-PF"
   },
   "US7472623013": {
@@ -6535,8 +6540,8 @@
     "yahoo_ticker": null
   },
   "US74965L2007": {
-    "adv_30d": 30806,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 31081,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "RLJ-PA"
   },
   "US75574U4085": {
@@ -6611,7 +6616,7 @@
   },
   "US7838922018": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US78407R2040": {
@@ -6630,8 +6635,8 @@
     "yahoo_ticker": null
   },
   "US78410V2007": {
-    "adv_30d": 49892,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 63710,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SCE-PL"
   },
   "US78440X5077": {
@@ -6661,7 +6666,7 @@
   },
   "US80620A2087": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US8085136005": {
@@ -6680,8 +6685,8 @@
     "yahoo_ticker": null
   },
   "US8168516040": {
-    "adv_30d": 5234297,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 4925348,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SRE"
   },
   "US82452J3077": {
@@ -6695,13 +6700,13 @@
     "yahoo_ticker": "QXO"
   },
   "US8425874042": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7298417,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "US8425878001": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7298417,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "US8425878183": {
@@ -6711,17 +6716,17 @@
   },
   "US8425878423": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US8425878670": {
-    "adv_30d": 7844077,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 7298417,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "SO"
   },
   "US8425878837": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US84857L3096": {
@@ -6820,18 +6825,18 @@
     "yahoo_ticker": "SYF-PB"
   },
   "US87264A1051": {
-    "adv_30d": 5423283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5084543,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TMUS"
   },
   "US87264A2042": {
-    "adv_30d": 5423283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5084543,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TMUS"
   },
   "US87264A3032": {
-    "adv_30d": 5423283,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 5084543,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "TMUS"
   },
   "US8726521029": {
@@ -6846,17 +6851,17 @@
   },
   "US8794337613": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US8794337878": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US8805913006": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US8805914095": {
@@ -6871,7 +6876,7 @@
   },
   "US8935266812": {
     "adv_30d": null,
-    "fetched_date": "2026-12-12",
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": null
   },
   "US8964426055": {
@@ -6960,8 +6965,8 @@
     "yahoo_ticker": "USB-PA"
   },
   "US9030025095": {
-    "adv_30d": 23211,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 24609,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "UMH-PD"
   },
   "US9116847024": {
@@ -6985,8 +6990,8 @@
     "yahoo_ticker": "UNM"
   },
   "US9182842099": {
-    "adv_30d": 445237,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 423178,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VSEC"
   },
   "US9197942066": {
@@ -7005,23 +7010,23 @@
     "yahoo_ticker": null
   },
   "US9290427940": {
-    "adv_30d": 46356,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 42438,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PO"
   },
   "US9290428104": {
-    "adv_30d": 28398,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 28074,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PN"
   },
   "US9290428286": {
-    "adv_30d": 29955,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 30255,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PM"
   },
   "US9290428443": {
-    "adv_30d": 28021,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 29850,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "VNO-PL"
   },
   "US9290892093": {
@@ -7095,8 +7100,8 @@
     "yahoo_ticker": "WAL-PA"
   },
   "US9633202059": {
-    "adv_30d": 137342,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 102492,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "WHR-PA"
   },
   "US97650W4050": {
@@ -7115,8 +7120,8 @@
     "yahoo_ticker": null
   },
   "US98389B8789": {
-    "adv_30d": 9501953,
-    "fetched_date": "2026-12-12",
+    "adv_30d": 9048397,
+    "fetched_date": "2026-12-22",
     "yahoo_ticker": "XEL"
   },
   "USG162522670": {
